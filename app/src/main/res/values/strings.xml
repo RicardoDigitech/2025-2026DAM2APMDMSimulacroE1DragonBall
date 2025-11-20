@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">2025-2026 DAM 2A PMDM Simulacro E1 Dragon Ball</string>
+    <string name="hint_distancia">Distancia</string>
+    <string name="hint_unidad_destino">Unidad de destino</string>
+    <string name="boton_enviar">ENVIAR</string>
+    <string name="boton_devolver">DEVOLVER</string>
+    <string name="key_distancia">DISTANCIA</string>
+    <string name="key_destino">DESTINO</string>
+    <string name="key_resultado">RESULTADO</string>
+</resources>
